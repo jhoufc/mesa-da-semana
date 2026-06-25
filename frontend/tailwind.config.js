@@ -1,0 +1,68 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  theme: {
+    extend: {
+      colors: {
+        brand: {
+          50: '#f7f8f3',
+          100: '#eef0e5',
+          200: '#dde2cc',
+          300: '#c4cca6',
+          400: '#a3b07a',
+          500: '#7d8f55',
+          600: '#5f6e3e',
+          700: '#4a5632',
+          800: '#3b4529',
+          900: '#2d3520',
+        },
+        warm: {
+          50: '#fefcf5',
+          100: '#fdf6e3',
+          200: '#faecc4',
+          300: '#f5dc9a',
+          400: '#edc66a',
+          500: '#d4a843',
+          600: '#b8892e',
+          700: '#996b24',
+          800: '#7a5520',
+          900: '#5e421b',
+        },
+        earth: {
+          50: '#faf8f5',
+          100: '#f2ede6',
+          200: '#e6ddd0',
+          300: '#d4c4ae',
+          400: '#bea68a',
+          500: '#a88c6c',
+          600: '#8a7058',
+          700: '#6e5946',
+          800: '#574639',
+          900: '#43362d',
+        },
+        night: {
+          50: '#f0f1f5',
+          100: '#d9dbe6',
+          200: '#b3b7cd',
+          300: '#8d93b4',
+          400: '#6b729e',
+          500: '#4e5585',
+          600: '#3d436b',
+          700: '#2e3352',
+          800: '#1e2238',
+          900: '#141726',
+          950: '#0c0e18',
+        },
+      },
+      fontFamily: {
+        display: ['"DM Serif Display"', 'Georgia', 'serif'],
+        body: ['"DM Sans"', 'system-ui', 'sans-serif'],
+      },
+      borderRadius: {
+        '2xl': '1rem',
+        '3xl': '1.5rem',
+      },
+    },
+  },
+  plugins: [],
+};

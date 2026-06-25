@@ -1,0 +1,24 @@
+{
+  "name": "mesa-da-semana",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node start.js",
+    "build:frontend": "cd frontend && npm run build",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "zip-deploy": "node zip-deploy.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "mongoose": "^8.8.0",
+    "dotenv": "^16.4.0",
+    "cors": "^2.8.5",
+    "jsonwebtoken": "^9.0.2",
+    "bcryptjs": "^2.4.3",
+    "zod": "^3.23.0",
+    "helmet": "^8.0.0",
+    "express-rate-limit": "^7.4.0",
+    "cookie-parser": "^1.4.7"
+  }
+}

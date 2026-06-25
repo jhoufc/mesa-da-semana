@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.zip
+.DS_Store
+release/
+*.log
+.claude/
